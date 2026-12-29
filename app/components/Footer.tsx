@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 
 export function DirectoryBadge() {
@@ -24,13 +25,17 @@ export default function Footer() {
           </a>
         </div>
 
-        <div className="flex justify-center mb-12">
+        <div className="flex flex-wrap items-center justify-center gap-6 mb-12">
           <DirectoryBadge />
+          <a href="https://toastlaunch.com/products/y-axis" data-toastlaunch="y-axis">
+            <Image src="https://toastlaunch.com/badges/featured-dark.svg"
+                 alt="Featured on ToastLaunch" width={220} height={54} />
+          </a>
         </div>
 
         {/* Copyright */}
         <div className="text-center text-ai-text-muted text-xs mb-12">
-          <p>© 2026 Y-Axis.</p>
+          <p>© 2027 Y-Axis.</p>
         </div>
 
         {/* Giant Y-Axis Text */}
